@@ -1,3 +1,4 @@
+
 #Production ML System: Transaction Fraud Detection
 
 This project scores financial transactions for fraud risk. It uses only
@@ -93,3 +94,6 @@ source .venv/bin/activate
 The model ranks transactions for manual review. It does not automatically block
 transactions. `/predict` validates request data and returns HTTP 503 if scoring
 fails, so the caller can route the transaction to a manual or rule-based fallback.
+
+# mlme-transaction-fraud-detection
+>>>>>>> 6d3eabfbdf19d14b9910f9ee7b8d44ebdbf42d42
