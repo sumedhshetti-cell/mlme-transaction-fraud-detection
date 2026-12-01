@@ -1,0 +1,69 @@
+{
+  "baseline_validation_pr_auc": 0.0005888559534699018,
+  "model_selection_metric": "validation PR-AUC",
+  "selected_model": "hist_gradient_boosting",
+  "review_capacity": 0.05,
+  "validation_candidates": {
+    "logistic_regression": {
+      "pr_auc": 0.47377147170169426,
+      "roc_auc": 0.9987240012238938,
+      "precision": 0.011777032690695724,
+      "recall": 1.0,
+      "f1": 0.023279897270204217,
+      "fraud_rate": 0.0005888559534699018,
+      "alert_rate": 0.05000036672523792,
+      "alerts": 47720,
+      "true_positives": 562,
+      "false_positives": 47158,
+      "true_negatives": 906673,
+      "false_negatives": 0,
+      "threshold": 0.3146540541757284
+    },
+    "hist_gradient_boosting": {
+      "pr_auc": 0.8553461758891772,
+      "roc_auc": 0.9998908634079111,
+      "precision": 0.01142508639967473,
+      "recall": 1.0,
+      "f1": 0.02259205660073967,
+      "fraud_rate": 0.0005888559534699018,
+      "alert_rate": 0.05154061272452753,
+      "alerts": 49190,
+      "true_positives": 562,
+      "false_positives": 48628,
+      "true_negatives": 905203,
+      "false_negatives": 0,
+      "threshold": 0.001909288780135296
+    }
+  },
+  "test": {
+    "pr_auc": 0.9608117549963366,
+    "roc_auc": 0.9998724483460464,
+    "precision": 0.0836638416899762,
+    "recall": 1.0,
+    "f1": 0.1544092152405902,
+    "fraud_rate": 0.00419952786745083,
+    "alert_rate": 0.050195254994535796,
+    "alerts": 47906,
+    "true_positives": 4008,
+    "false_positives": 43898,
+    "true_negatives": 906487,
+    "false_negatives": 0
+  },
+  "threshold": 0.001909288780135296,
+  "rows": {
+    "train": 4453834,
+    "validation": 954393,
+    "test": 954393
+  },
+  "leakage_exclusions": [
+    "nameOrig",
+    "nameDest",
+    "newbalanceOrig",
+    "newbalanceDest",
+    "isFlaggedFraud"
+  ],
+  "report_figures": [
+    "reports/precision_recall_curve.png",
+    "reports/confusion_matrix.png"
+  ]
+}

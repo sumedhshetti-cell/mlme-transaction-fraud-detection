@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Large source data is downloaded from Kaggle at runtime.
+Synthetic_Financial_datasets_log.csv
+data/
+
+# Local documents and generated deliverables.
+output/
+*.docx
+*.pdf
+~$*
